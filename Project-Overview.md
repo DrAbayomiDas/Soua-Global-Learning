@@ -1,4 +1,4 @@
-# SOUA Global Learning – Project Overview
+**SOUA Global Learning – Project Overview**
 
 **Location:** Praia, Santiago, Cabo Verde
 
