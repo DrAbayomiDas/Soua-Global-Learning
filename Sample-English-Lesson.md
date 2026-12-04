@@ -1,18 +1,18 @@
-# SOUA Global Learning
-## Sample English Lesson Plan
+ **SOUA Global Learning
+Sample English Lesson Plan**
 
 **Subject:** English Language  
 **Topic:** Introducing Yourself and Building Confidence  
 **Level:** Beginner / Elementary  
 **Duration:** 45 minutes
 
-### Learning Objectives
+**Learning Objectives**
 By the end of the lesson, learners should be able to:
 - Introduce themselves in simple English.
 - Ask and answer basic personal questions.
 - Construct simple sentences about themselves.
 
-### Lesson Structure
+ **Lesson Structure**
 
 | Stage | Activity | Time |
 |---|---|---:|
@@ -22,10 +22,10 @@ By the end of the lesson, learners should be able to:
 | Speaking Practice | Pair introductions and role-play | 15 min |
 | Review | Feedback and corrections | 5 min |
 
-### Teaching Methodology
+ **Teaching Methodology**
 Student-centred learning, guided conversations, repetition, role-play and practical communication.
 
-### Assessment
+ **Assessment**
 Learners introduce themselves independently and answer simple follow-up questions.
 
 **Prepared by:** SOUA Global Learning  
